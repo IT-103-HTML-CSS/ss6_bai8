@@ -1,0 +1,52 @@
+/* ===== ID selector cho form ===== */
+#register-form {
+  width: 400px;
+  background: #f1f7f9;
+  padding: 24px;
+  border-radius: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Descendant selector ===== */
+/* #register-form label {
+  display: block;
+  margin-bottom: 3px;
+  font-weight: 600;
+} */
+
+/* ===== Attribute selector ===== */
+#register-form input[type="text"],
+#register-form input[type="email"],
+#register-form input[type="password"] {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #bcd;
+  border-radius: 6px;
+  font-size: 14px;
+  
+}
+
+/* ===== Pseudo-class :focus ===== */
+#register-form input:focus {
+outline: none;
+
+  border-color: #04315f;
+  box-shadow: 0 0 0 3px rgba(59, 35, 215, 0.2);
+}
+
+/* ===== Button ===== */
+#register-form button {
+  padding: 10px 18px;
+  background: #2a9df4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* ===== Pseudo-class :hover ===== */
+#register-form button:hover {
+  background: #1c86d1;
+}
